@@ -84,3 +84,12 @@ git push
 
 - `A01_102L_Peru.drawio`: pasos para asociar 102L_Peru con 102C_Peru.
 - `A02_Participante.drawio`: enfoque Local ↔ Cloud y las ramas de los 6 hermanos.
+
+## Abrir Git Graph en VS Code
+
+Con la extensión **Git Graph** instalada y la carpeta del repositorio abierta:
+
+1. Presiona `Ctrl + Shift + P` para abrir la paleta de comandos.
+2. Escribe **Git Graph: View Git Graph** y selecciona la opción.
+
+Se abrirá el gráfico de commits y ramas del repositorio. Consultar el gráfico no modifica los archivos.
